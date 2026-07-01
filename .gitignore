@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+
+# Project - never commit real ETLM/precheck files (contain supplier data)
+sample_input/*.xlsx
+sample_input/*.xls
+sample_output/*.xlsx
+sample_output/*.xls
+sample_output/*.txt
+
+# Generated bat file (contains local paths)
+_launch_rosebread.bat
+
+# Logs
+*.log
